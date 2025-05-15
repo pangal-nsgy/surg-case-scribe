@@ -1,0 +1,11 @@
+surgery_description,pt_name,medical_record_number,date_of_birth,procedure_date,facility,comments
+"T10-Pelvis Posterior Fusion. Uncomplicated. Desai. 2/2/25",John Smith,MRN12345,1965-08-15,2025-02-02,University Medical Center,Post-MVA spinal stabilization
+"C3-C5 Laminectomy with Fusion. Uncomplicated. Johnson. 3/15/25",Emma Davis,MRN23456,1978-03-22,2025-03-15,Memorial Neuroscience Institute,Cervical stenosis with myelopathy
+"L4-L5 Discectomy with Microdissection. Uncomplicated. Chen. 1/10/25",Robert Wilson,MRN34567,1982-11-05,2025-01-10,Neuro Specialists Hospital,Lumbar disc herniation
+"Anterior Cervical Discectomy and Fusion C5-C6. Desai. 2/25/25",David Miller,MRN78901,1960-07-08,2025-02-25,University Medical Center,Cervical radiculopathy
+"Posterior Lumbar Interbody Fusion L5-S1. Chen. 1/15/25",Thomas Nelson,MRN90123,1968-04-03,2025-01-15,Neuro Specialists Hospital,Spondylolisthesis
+"Spinal Cord Stimulator Placement. Desai. 2/22/25",Richard Martin,MRN34567,1963-11-14,2025-02-22,University Medical Center,Failed back surgery syndrome
+"Occipital-Cervical Fusion. Johnson. 3/8/25",Elizabeth Jackson,MRN45678,1980-01-19,2025-03-08,Memorial Neuroscience Institute,Craniocervical instability
+"Kyphoplasty T12. Uncomplicated. Chen. 1/5/25",Barbara White,MRN67890,1945-05-12,2025-01-05,Neuro Specialists Hospital,Osteoporotic compression fracture
+"Thoracic Laminectomy T6-T8. Uncomplicated. Desai. 2/15/25",George Lewis,MRN78901,1972-09-30,2025-02-15,University Medical Center,Thoracic myelopathy
+"Revision Lumbar Fusion L3-L5. Complicated. Johnson. 3/22/25",Linda Clark,MRN89012,1958-03-14,2025-03-22,Memorial Neuroscience Institute,Adjacent segment disease 

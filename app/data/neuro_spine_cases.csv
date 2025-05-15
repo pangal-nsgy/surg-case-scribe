@@ -1,0 +1,11 @@
+Procedure,Patient Name,MRN,DOB
+"T10-Pelvis. Uncomplicated. Desai. 2/2/25",John Smith,MRN45678,1975-03-22
+"C3-C5. Cervical Stenosis. Johnson. 3/15/25",Emma Davis,MRN56789,1968-11-05
+"L4-L5. Herniated disc. Chen. 1/10/25",Robert Wilson,MRN67890,1982-05-30
+"Occipital-Cervical Fusion. Trauma. Desai. 2/11/25",David Brown,MRN78901,1970-07-08
+"L1-L3. Compression fracture. Johnson. 3/5/25",Michael Taylor,MRN89012,1955-09-12
+"T8 laminectomy. Myelopathy. Chen. 1/22/25",Jennifer Williams,MRN90123,1960-02-25
+"T4-T7. Kyphoplasty. Desai. 2/25/25",Sarah Miller,MRN01234,1945-07-08
+"C5-C6. Radiculopathy. Johnson. 3/20/25",Thomas Garcia,MRN12345,1972-10-17
+"L5-S1. Spondylolisthesis. Chen. 1/15/25",Barbara Anderson,MRN23456,1958-04-03
+"T12-L2. Post-traumatic. Desai. 2/10/25",Richard White,MRN34567,1980-12-28 

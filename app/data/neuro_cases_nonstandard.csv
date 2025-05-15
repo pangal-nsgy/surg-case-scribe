@@ -1,0 +1,11 @@
+Case_Description,Patient,Record#,Birth_Date,Operation_Date,Medical_Facility,Additional_Info
+"T10-Pelvis. Uncomplicated. Desai. 2/2/25",John Smith,MRN12345,1965-08-15,2025-02-02,University Medical Center,Post-MVA spinal stabilization
+"C3-C5 Laminectomy. Uncomplicated. Johnson. 3/15/25",Emma Davis,MRN23456,1978-03-22,2025-03-15,Memorial Neuroscience Institute,Cervical stenosis with myelopathy
+"L4-L5 Discectomy. Uncomplicated. Chen. 1/10/25",Robert Wilson,MRN34567,1982-11-05,2025-01-10,Neuro Specialists Hospital,Lumbar disc herniation
+"Craniotomy for Meningioma Resection. Desai. 2/18/25",Sarah Thompson,MRN45678,1970-05-30,2025-02-18,University Medical Center,Right frontal meningioma
+"VP Shunt Placement. Johnson. 3/5/25",Michael Garcia,MRN56789,1955-09-12,2025-03-05,Memorial Neuroscience Institute,Normal pressure hydrocephalus
+"Endoscopic Transsphenoidal Pituitary Resection. Chen. 1/22/25",Jennifer Lopez,MRN67890,1985-02-25,2025-01-22,Neuro Specialists Hospital,Non-functioning pituitary adenoma
+"Anterior Cervical Discectomy and Fusion C5-C6. Desai. 2/25/25",David Miller,MRN78901,1960-07-08,2025-02-25,University Medical Center,Cervical radiculopathy
+"Stereotactic Brain Biopsy. Johnson. 3/20/25",Patricia Brown,MRN89012,1972-10-17,2025-03-20,Memorial Neuroscience Institute,Left temporal lesion
+"Posterior Lumbar Interbody Fusion L5-S1. Chen. 1/15/25",Thomas Nelson,MRN90123,1968-04-03,2025-01-15,Neuro Specialists Hospital,Spondylolisthesis
+"Craniectomy for Subdural Hematoma Evacuation. Desai. 2/10/25",Susan Williams,MRN01234,1950-12-28,2025-02-10,University Medical Center,Acute traumatic SDH 
