@@ -1,14 +1,15 @@
-# Surgical Case Scribe
+# Next.js Boilerplate
 
-A modern web application to help surgeons and medical residents automate CPT code identification for their case logs.
+This repository contains a Next.js application for processing surgical case files.
 
 ## Features
 
-- **Smart CSV Upload**: Upload your case logs in CSV format with any column structure
-- **AI-Powered Column Standardization**: Automatically identifies and maps your custom column names to standardized formats
-- **Intelligent Date Parsing**: Handles various date formats and intelligently converts them to a standardized format
-- **CPT Code Prediction**: Predicts the most likely CPT codes for surgical procedures based on descriptions
-- **Modern User Interface**: Clean, responsive design built with Next.js and Tailwind CSS
+- CSV file upload and processing
+- AI-powered column standardization
+- CPT code prediction
+- Modern React UI
+
+## Last updated: May 15, 2024
 
 ## Technologies Used
 
