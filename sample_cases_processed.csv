@@ -1,0 +1,11 @@
+procedure_type,procedure_date,patient_id,hospital,attending,cpt_code,predicted_cpt_code,cpt_description,confidence
+Laparoscopic appendectomy,2023-05-12,PT35689b40,University Hospital,Dr. Smith,,,,0.0
+Total knee replacement,2023-05-14,PTd5ca5e70,Memorial Hospital,Dr. Johnson,,,,0.0
+Coronary artery bypass graft,2023-05-15,PTbaaa79ce,Cardiac Center,Dr. Williams,,,,0.0
+Endoscopic sinus surgery,2023-05-18,PT326433fc,ENT Specialists,Dr. Brown,,,,0.0
+Laparoscopic cholecystectomy,2023-05-20,PT95233e49,University Hospital,Dr. Davis,,,,0.0
+Cesarean section,2023-05-22,PT6fc5c29f,Women's Hospital,Dr. Martinez,,,,0.0
+Exploratory laparotomy with small bowel resection,2023-05-25,PT303a0ef9,General Hospital,Dr. Lee,,,,0.0
+Craniotomy for brain tumor,2023-05-27,PT2180b142,Neuroscience Center,Dr. Wilson,,,,0.0
+Transurethral resection of prostate,2023-05-29,PT0baad5e9,Urology Institute,Dr. Taylor,,,,0.0
+Arthroscopic rotator cuff repair,2023-05-30,PT2e23087d,Sports Medicine Center,Dr. Anderson ,,,,0.0

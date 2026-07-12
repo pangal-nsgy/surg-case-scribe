@@ -1,0 +1,11 @@
+procedure_date,procedure_type,patient_id,hospital,attending,cpt_code
+2023-05-12,Laparoscopic appendectomy,RHC202310982,University Hospital,Dr. Smith,
+2023-05-14,"Total knee arthroplasty, left",RHC202323456,Memorial Hospital,Dr. Johnson,
+2023-05-15,Coronary artery bypass graft x3,RHC34567,Cardiac Center,Dr. Williams,
+2023-05-18,Endoscopic sinus surgery/FRONTAL SINUS,RHC45678,ENT Specialists,Dr. Brown,
+2023-05-20,Laparoscopic cholecystectomy,PT56789RHC,Universityersity,Dr. Davis,
+2023-05-20,Cesarean section (STAT),PT67890,Women's Hospital,Dr. Martinez,
+2023-05-25,Exploratory laparotomy W/ SB RESECTION,PT78901,General Hospital,Dr. Lee,
+2023-05-27,Craniotomy - BT RESECTION,PT89012,Neuroscience Center,Dr. Wilson,
+2023-05-29,Transurethral resection of prostate,PT90123,Urology Institute,Dr. Taylor,
+2023-05-30,Arthroscopic rotator cuff repair,PT01234,Sports Medicine Center,Dr. Anderson,
